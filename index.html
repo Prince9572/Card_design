@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Portfolio</title>
+    <style>
+        body{
+            margin: 0px;
+            
+        }
+        .Main{
+            position: relative;
+            width: 100vw;
+            height: 100vh;
+            background: linear-gradient(to left, rgb(5, 139, 188), rgb(3, 106, 29));
+        }
+        .sub1{
+            position: absolute;
+            top: 10vh;
+            right: 10vw;
+            width: 70vw;
+            height: 80vh;
+            background-color: rgba(38, 3, 145, 0.823);
+            left: 20vw;
+            border-radius: 80px 40px 80px 40px;
+        }
+        .sub2{
+            top: 20vh;
+            width: 30vw;
+            height: 50vh;
+            background-color: dodgerblue;
+            position: absolute;
+            left: 25vw;
+            border-radius: 80px 20px 80px 20px;
+            font-size: x-large;
+            padding-left: 20px;
+            color: aliceblue;
+
+        }
+        .sub3{
+            top: 30vh;
+            width: 30vw;
+            height: 50vh;
+            background-color: dodgerblue;
+            position: absolute;
+            right: 15vw;
+            border-radius: 80px 20px 80px 20px;
+        }
+        .sub3 img{
+            width: 90%;
+            height: 90%;
+            border-radius: 80px 20px 80px 20px;
+            margin-left: 5%;
+            margin-top: 5%;
+            border: solid aliceblue 3px;
+        }
+        .sub2 button{
+            align-items: center;
+            width: 180px;
+            height: 50px;
+            background-color: rgb(0, 0, 0);
+            font-size: large;
+            border-radius: 20px 5px 20px 5px;
+            color: aliceblue;
+            font-weight: bold;
+            border: solid aliceblue 3px;
+        }
+        .sub4{
+            display: none;
+            top: 30vh;
+            width: 30vw;
+            height: 50vh;
+            background-color: dodgerblue;
+            position: absolute;
+            right: 15vw;
+            border-radius: 80px 20px 80px 20px;
+        }
+        .sub4 img{
+            width: 90%;
+            height: 90%;
+            border-radius: 80px 20px 80px 20px;
+            margin-left: 5%;
+            margin-top: 5%;
+            border: solid aliceblue 3px;
+        }
+    </style>
+</head>
+<body>
+    <div class="Main">
+        <div class="sub1">
+            
+        </div>
+        <div class="sub2">
+            <h1 id="heading1">Prince Kumar H</h1>
+            <h1 id="heading2">Intern in <span style="color: black;">ShardaTech</span></h1>
+            <h1 id="heading3"> Cse <span style ="color: rgb(22, 12, 77);"> pursuing</span></h1>
+            <button id="b1" onclick="changeContent()" type="button">Explore</button>
+
+        </div>
+        <div class="sub3" id="sub3">
+            <img src="image copy.png" alt="">
+        </div>
+        <div class="sub4" id="sub4">
+            <img src="image.png" alt="">
+        </div>
+    </div>
+</body>
+<script>
+    function changeContent(){
+        document.getElementById("heading1").innerHTML = "Welcome to Prince Portfolio"
+        document.getElementById("heading2").innerHTML = "Placed in tcs"
+        document.getElementById("heading3").innerHTML = "MERN developer"
+
+        document.getElementById("sub3").style.display = "none"
+        document.getElementById("sub4").style.display = "block"
+    }
+</script>
+</html>
